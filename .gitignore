@@ -1,8 +1,10 @@
-# Learner's workbench and virtual envs — never commit these
-my-coach/
+# Keep the finished personal app; ignore its local environment and practice history.
 .venv/
 __pycache__/
+*.pyc
 .env
+my-coach/data/results.json
+my-coach/data/.results-*.tmp
 
 # Tool caches
 .pytest_cache/
