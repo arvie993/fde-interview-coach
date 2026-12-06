@@ -1,4 +1,4 @@
-# arvie993's FDE Interview Coach
+# arvie993's Int Coach
 
 My runnable version of the **FDE Interview Prep Assistant**, based on
 [uday-ik/fde-interview-coach](https://github.com/uday-ik/fde-interview-coach)
